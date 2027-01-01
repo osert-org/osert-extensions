@@ -1,0 +1,9 @@
+{
+  "id": "authorisation-analyser",
+  "name": "Authorisation Analyser",
+  "authors": "OSERT",
+  "description": "Tests access control across several accounts at once. Each account is signed in in a browser of its own; every request of the master account is sent again for each other account with that account's own session, and the responses are compared in a matrix.",
+  "version": "1.0.0",
+  "licence": "AGPL-3.0",
+  "updated": "2027-01-01"
+}
